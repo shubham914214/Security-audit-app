@@ -229,7 +229,7 @@ Here is a high-level overview of the project's layout:
 ```
 ### Follow Me On
 
-[Linkedin](https://www.linkedin.com/in/navnee1h/) | [Portfolio](https://navnee1h.github.io/terminal-portfolio)
+
 
 ## 🤝 Usage & Contributions
 
